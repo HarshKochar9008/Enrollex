@@ -20,6 +20,11 @@ import random
 from idcard import StudentIDCardGenerator, StudentDataFormatter
 from dotenv import load_dotenv
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 # Load environment variables
 load_dotenv()
 
